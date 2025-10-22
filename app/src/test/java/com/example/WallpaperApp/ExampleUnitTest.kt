@@ -1,4 +1,4 @@
-package com.example.bai2
+package com.example.WallpaperApp
 
 import org.junit.Test
 

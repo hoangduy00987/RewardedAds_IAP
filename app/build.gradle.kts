@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.bai2"
+    namespace = "com.example.WallpaperApp"
     compileSdk = 36
 
     defaultConfig {
