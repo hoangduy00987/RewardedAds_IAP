@@ -4,37 +4,43 @@
     android:layout_width="match_parent"
     android:layout_height="280dp"
     android:layout_margin="8dp"
-    app:cardCornerRadius="16dp"
-    app:cardElevation="6dp"
-    android:foreground="?attr/selectableItemBackground">
+    app:cardCornerRadius="18dp"
+    app:cardElevation="8dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:clipToOutline="true">
 
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent">
 
+        <!-- Ảnh nền -->
         <ImageView
             android:id="@+id/imgWallpaper"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:scaleType="centerCrop"
             android:adjustViewBounds="true"
-            android:contentDescription="@string/app_name"
-            android:background="#000000" />
+            android:contentDescription="@string/app_name" />
+
 
         <View
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:background="#33000000" />
+            android:background="#22000000" />
 
+        <!-- Icon tải xuống -->
         <ImageView
             android:id="@+id/btnDownload"
-            android:layout_width="46dp"
-            android:layout_height="46dp"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
             android:layout_gravity="bottom|end"
-            android:layout_margin="10dp"
-            android:backgroundTint="@android:color/transparent"
+            android:layout_margin="14dp"
+            android:padding="10dp"
             android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/download" />
+            android:src="@drawable/download"
+            app:tint="@android:color/white" />
+
+
 
     </FrameLayout>
 
